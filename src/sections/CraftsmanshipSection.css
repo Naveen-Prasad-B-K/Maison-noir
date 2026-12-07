@@ -1,0 +1,438 @@
+.craftsmanship-section {
+  --craft-gold: #c6a15b;
+  --craft-ivory: #f5ebdd;
+  --craft-muted: rgba(245, 235, 221, 0.58);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(92px, 11vw, 164px) 7.3% clamp(100px, 11vw, 168px);
+  border-top: 1px solid rgba(198, 161, 91, 0.17);
+  background:
+    radial-gradient(ellipse at 18% 55%, rgba(80, 38, 21, 0.23), transparent 36%),
+    radial-gradient(ellipse at 92% 18%, rgba(46, 26, 17, 0.2), transparent 30%),
+    linear-gradient(125deg, #0d0908 0%, #090807 52%, #100b09 100%);
+}
+
+.craftsmanship-section::before,
+.craftsmanship-section::after {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, rgba(198, 161, 91, 0.1) 18%, rgba(198, 161, 91, 0.05) 82%, transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.craftsmanship-section::before {
+  left: 3.65%;
+}
+
+.craftsmanship-section::after {
+  right: 3.65%;
+}
+
+.craftsmanship-inner {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1370px);
+  margin: 0 auto;
+}
+
+.craftsmanship-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(56px, 8.3vw, 126px);
+}
+
+.craftsmanship-visual {
+  position: relative;
+  min-width: 0;
+  height: clamp(480px, 51vw, 690px);
+  isolation: isolate;
+}
+
+.craftsmanship-image-main {
+  position: absolute;
+  inset: 0 14% 0 0;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(198, 161, 91, 0.35);
+  background: #1b100d;
+}
+
+.craftsmanship-image-main::after {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(9, 8, 7, 0.05) 30%, rgba(9, 8, 7, 0.68) 100%),
+    linear-gradient(90deg, rgba(9, 8, 7, 0.12), transparent 60%);
+  content: "";
+  pointer-events: none;
+}
+
+.craftsmanship-image-main img {
+  position: absolute;
+  top: -4%;
+  left: 0;
+  width: 100%;
+  height: 108%;
+  object-fit: cover;
+  object-position: 52% center;
+  filter: brightness(0.78) saturate(0.77) sepia(0.12);
+}
+
+.craftsmanship-image-main::before {
+  position: absolute;
+  z-index: 1;
+  inset: 11px;
+  border: 1px solid rgba(245, 235, 221, 0.16);
+  content: "";
+  pointer-events: none;
+}
+
+.craftsmanship-image-caption {
+  position: absolute;
+  z-index: 2;
+  right: 28px;
+  bottom: 28px;
+  left: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: rgba(245, 235, 221, 0.74);
+  font-family: var(--font-sans);
+  font-size: 7px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+}
+
+.craftsmanship-image-caption span:first-child {
+  color: var(--craft-gold);
+}
+
+.craftsmanship-image-detail {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: 8%;
+  width: 40%;
+  height: 37%;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(198, 161, 91, 0.76);
+  background: #1b100d;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+}
+
+.craftsmanship-image-detail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 57%;
+  filter: brightness(0.77) saturate(0.82);
+}
+
+.craftsmanship-image-detail::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 56%, rgba(9, 8, 7, 0.84) 100%);
+  content: "";
+  pointer-events: none;
+}
+
+.craftsmanship-image-detail figcaption {
+  position: absolute;
+  z-index: 1;
+  right: 13px;
+  bottom: 14px;
+  left: 13px;
+  color: var(--craft-ivory);
+  font-family: var(--font-sans);
+  font-size: 6px;
+  letter-spacing: 0.15em;
+}
+
+.craftsmanship-visual-index {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  color: var(--craft-gold);
+  font-family: var(--font-sans);
+  font-size: 7px;
+  letter-spacing: 0.2em;
+  writing-mode: vertical-rl;
+}
+
+.craftsmanship-copy {
+  max-width: 560px;
+  padding: 18px 0 14px;
+}
+
+.craftsmanship-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 0 27px;
+  color: var(--craft-gold);
+  font-family: var(--font-sans);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+}
+
+.craftsmanship-eyebrow span {
+  width: 24px;
+  height: 1px;
+  background: var(--craft-gold);
+}
+
+.craftsmanship-title {
+  margin: 0;
+  color: var(--craft-ivory);
+  font-family: var(--font-display);
+  font-size: clamp(53px, 6.05vw, 82px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 0.99;
+}
+
+.craftsmanship-title em {
+  color: var(--craft-gold);
+  font-weight: 400;
+}
+
+.craftsmanship-paragraph {
+  max-width: 500px;
+  color: var(--craft-muted);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: 0.012em;
+  line-height: 1.95;
+}
+
+.craftsmanship-paragraph--lead {
+  margin: 29px 0 14px;
+}
+
+.craftsmanship-paragraph--secondary {
+  margin: 0;
+  color: rgba(245, 235, 221, 0.47);
+}
+
+.craftsmanship-intention {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 14px;
+  margin: 28px 0 25px;
+  color: rgba(245, 235, 221, 0.68);
+  font-family: var(--font-sans);
+  font-size: 7px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+}
+
+.craftsmanship-rule {
+  display: block;
+  width: 1px;
+  height: 42px;
+  background: linear-gradient(180deg, var(--craft-gold), rgba(198, 161, 91, 0.12));
+  transform-origin: top center;
+}
+
+.craftsmanship-cta {
+  position: relative;
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  overflow: hidden;
+  padding: 0 22px;
+  border: 1px solid rgba(198, 161, 91, 0.62);
+  color: var(--craft-ivory);
+  font-family: var(--font-sans);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.19em;
+  text-decoration: none;
+  transition: color 260ms ease, border-color 260ms ease;
+}
+
+.craftsmanship-cta::before {
+  position: absolute;
+  inset: 0;
+  background: var(--craft-gold);
+  content: "";
+  transform: translateY(102%);
+  transition: transform 340ms cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+.craftsmanship-cta span,
+.craftsmanship-cta svg {
+  position: relative;
+  z-index: 1;
+}
+
+.craftsmanship-cta svg {
+  color: var(--craft-gold);
+  transition: color 260ms ease, transform 260ms ease;
+}
+
+.craftsmanship-cta:hover,
+.craftsmanship-cta:focus-visible {
+  border-color: var(--craft-gold);
+  color: #090807;
+}
+
+.craftsmanship-cta:hover::before,
+.craftsmanship-cta:focus-visible::before {
+  transform: translateY(0);
+}
+
+.craftsmanship-cta:hover svg,
+.craftsmanship-cta:focus-visible svg {
+  color: #090807;
+  transform: translateX(3px);
+}
+
+.craftsmanship-cta:focus-visible {
+  outline: 1px solid var(--craft-gold);
+  outline-offset: 4px;
+}
+
+.craftsmanship-signoff {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 34px 0 0;
+  color: rgba(245, 235, 221, 0.36);
+  font-family: var(--font-sans);
+  font-size: 6px;
+  letter-spacing: 0.18em;
+}
+
+.craftsmanship-signoff span:first-child {
+  color: rgba(198, 161, 91, 0.72);
+}
+
+.craftsmanship-signoff span + span::before {
+  display: inline-block;
+  width: 22px;
+  height: 1px;
+  margin: 0 12px 2px 0;
+  background: rgba(198, 161, 91, 0.42);
+  content: "";
+}
+
+@media (max-width: 960px) {
+  .craftsmanship-section {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  .craftsmanship-layout {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(38px, 5vw, 64px);
+  }
+
+  .craftsmanship-visual {
+    height: clamp(470px, 64vw, 620px);
+  }
+
+  .craftsmanship-title {
+    font-size: clamp(50px, 7vw, 70px);
+  }
+
+  .craftsmanship-paragraph {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 680px) {
+  .craftsmanship-section {
+    padding: 78px 6.5% 88px;
+  }
+
+  .craftsmanship-section::before {
+    left: 3%;
+  }
+
+  .craftsmanship-section::after {
+    right: 3%;
+  }
+
+  .craftsmanship-layout {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .craftsmanship-visual {
+    height: clamp(420px, 118vw, 600px);
+  }
+
+  .craftsmanship-image-main {
+    right: 13%;
+  }
+
+  .craftsmanship-image-detail {
+    width: 39%;
+    height: 37%;
+    bottom: 7%;
+  }
+
+  .craftsmanship-copy {
+    max-width: 560px;
+    padding: 0;
+  }
+
+  .craftsmanship-eyebrow {
+    margin-bottom: 20px;
+  }
+
+  .craftsmanship-title {
+    font-size: clamp(53px, 11vw, 72px);
+  }
+
+  .craftsmanship-paragraph {
+    font-size: 11px;
+  }
+
+  .craftsmanship-paragraph--lead {
+    margin-top: 23px;
+  }
+
+  .craftsmanship-intention {
+    margin: 23px 0 21px;
+  }
+}
+
+@media (max-width: 380px) {
+  .craftsmanship-visual {
+    height: 420px;
+  }
+
+  .craftsmanship-title {
+    font-size: 50px;
+  }
+
+  .craftsmanship-image-caption {
+    right: 19px;
+    bottom: 21px;
+    left: 19px;
+    font-size: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .craftsmanship-section *,
+  .craftsmanship-section *::before,
+  .craftsmanship-section *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
